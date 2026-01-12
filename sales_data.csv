@@ -1,0 +1,7 @@
+Order_ID,Customer_ID,Product,Order_Date,Total_Sales
+101,1,Pen,2022-02-10,500
+102,2,Notebook,2022-03-12,1200
+103,1,Pencil,2022-04-15,300
+104,3,Notebook,2022-03-18,1500
+105,4,Pen,2022-02-25,700
+106,5,Notebook,2022-05-20,900
